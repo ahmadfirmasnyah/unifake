@@ -1,24 +1,80 @@
-name: Release
+name: Release candidate (no publish)
 
-# Lockstep release: one tag publishes every registry at the same
-# version. Go additionally needs a bindings/go/vX.Y.Z tag.
-# This workflow is a skeleton until Phase 0 claims the names and
-# configures OIDC trusted publishing per registry.
 on:
   workflow_dispatch:
     inputs:
       version:
-        description: "Version to release, e.g. 0.1.0"
+        description: Workspace version to validate
         required: true
+        default: "0.1.0"
+
+permissions:
+  contents: read
 
 jobs:
   verify:
-    name: Verify before publish
+    name: Check and package a Linux candidate
     runs-on: ubuntu-latest
+    env:
+      RELEASE_VERSION: ${{ inputs.version }}
     steps:
       - uses: actions/checkout@v4
       - uses: dtolnay/rust-toolchain@stable
-      - run: cargo test --workspace
-      - run: cargo xtask validate-data
-      - name: TODO publish steps (crates.io, PyPI, npm, Go tag)
-        run: echo "Configure trusted publishing, then enable publish jobs. See docs/BINDINGS.md."
+        with:
+          components: rustfmt, clippy
+          targets: wasm32-wasip1
+      - uses: actions/setup-go@v5
+        with:
+          go-version: "1.22.12"
+          cache-dependency-path: bindings/go/go.sum
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: bindings/node/package-lock.json
+      - name: Check candidate version and notices
+        run: |
+          python scripts/check_release_candidate.py "$RELEASE_VERSION"
+          python scripts/sync_release_notices.py --check
+          python scripts/check_country_coverage.py
+      - name: Rust build, quality and package
+        run: |
+          cargo fmt --all -- --check
+          cargo clippy --locked --workspace --all-features --all-targets -- -D warnings
+          cargo test --locked --workspace --all-features
+          cargo xtask validate-data
+          cargo run -q --locked -p unifake --example conformance > /tmp/unifake-vectors.json
+          diff -u conformance/vectors.json /tmp/unifake-vectors.json
+          cmp conformance/vectors.json bindings/go/testdata/vectors.json
+          cargo package --locked -p unifake
+          mkdir -p release-preview/crates
+          cp "target/package/unifake-$RELEASE_VERSION.crate" release-preview/crates/
+      - name: Go module and embedded WASM
+        run: |
+          git diff --exit-code -- bindings/go/unifake.wasm
+          (cd bindings/go && go vet ./... && go test -count=1 ./...)
+          sha256sum bindings/go/unifake.wasm
+          bash bindings/go/build_wasm.sh
+          (cd bindings/go && go test -count=1 ./...)
+          sha256sum bindings/go/unifake.wasm
+      - name: Python wheel preview
+        run: |
+          python -m pip install 'maturin>=1.7,<2.0' twine
+          maturin build --manifest-path bindings/python/Cargo.toml --locked --release --out "$PWD/release-preview/python" --interpreter python
+          twine check release-preview/python/*
+      - name: Node package preview
+        run: |
+          mkdir -p "$PWD/release-preview/node"
+          cd bindings/node
+          npm ci --ignore-scripts
+          npm run build
+          npm test
+          npm pack --ignore-scripts --pack-destination "$GITHUB_WORKSPACE/release-preview/node"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: unifake-linux-release-preview
+          path: release-preview/
+          if-no-files-found: error

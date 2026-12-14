@@ -12,7 +12,9 @@ hard problem, solved with embedded WASM.
 | Bun | same Node-API addon | same npm package | working, own CI job |
 | Go | core → WASM, embedded, wazero runtime | Go module (`bindings/go/vX.Y.Z` tags) | working (embedded wasm) |
 | C / others | `unifake-ffi` C ABI, batch JSON | headers + static/shared lib | working (JSON + state handles) |
-| Future (Kotlin/Swift/Dart/.NET/...) | C ABI first; UniFFI/Diplomat if demand appears | per ecosystem | planned |
+| Java / Kotlin JVM | JNA calling the same Rust C ABI | Maven Central (candidate coordinate, not published) | release candidate; external native library required |
+| PHP | PHP FFI calling the same Rust C ABI | Packagist via root Composer manifest (candidate, not published) | release candidate; FFI and external native library required |
+| Future (Kotlin/Native, Swift, Dart, .NET, …) | C ABI first; UniFFI/Diplomat if demand appears | per ecosystem | planned |
 
 ## Rules for every binding
 

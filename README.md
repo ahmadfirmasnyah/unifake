@@ -59,6 +59,8 @@ cargo run -p unifake --example mvp
 | Python | `bindings/python` (PyO3 + maturin) | ✅ working |
 | Node.js / Bun | `bindings/node` (napi-rs) | ✅ working |
 | Go | `bindings/go` (embedded WASM + wazero) | ✅ working |
+| Java / Kotlin JVM | `bindings/jvm` (JNA + C ABI) | Release candidate, external native library |
+| PHP | `bindings/php` (PHP FFI + C ABI) | Release candidate, external native library |
 | C / future | `crates/unifake-ffi` (C ABI, JSON) | ✅ working |
 
 Details and rationale: [docs/BINDINGS.md](docs/BINDINGS.md).
@@ -109,6 +111,7 @@ cargo fmt --all && cargo clippy --workspace --all-targets
 - [Adding a locale](docs/ADDING_A_LOCALE.md) — new country, step by step
 - [Adding a module](docs/ADDING_A_MODULE.md) — address/internet/... step by step
 - [Bindings](docs/BINDINGS.md) — per-language strategy
+- [Release preparation](docs/RELEASE.md) — packaging and validation before publishing
 - [Data & licensing](docs/DATA_LICENSING.md) — sources and rules
 - [Country dataset tracker](docs/COUNTRY_COVERAGE.md) — 195 UN-scope states and per-dataset coverage
 - [Roadmap](docs/ROADMAP.md) — phases to 1.0

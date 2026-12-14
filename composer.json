@@ -1,0 +1,22 @@
+{
+    "name": "ahmadfirmasnyah/unifake",
+    "description": "Deterministic synthetic data for PHP, backed by the UniFake Rust core",
+    "type": "library",
+    "license": [
+        "MIT",
+        "Apache-2.0"
+    ],
+    "require": {
+        "php": "^8.2",
+        "ext-ffi": "*"
+    },
+    "autoload": {
+        "psr-4": {
+            "UniFake\\": "bindings/php/src/"
+        }
+    },
+    "homepage": "https://github.com/ahmadfirmasnyah/unifake",
+    "support": {
+        "issues": "https://github.com/ahmadfirmasnyah/unifake/issues"
+    }
+}
