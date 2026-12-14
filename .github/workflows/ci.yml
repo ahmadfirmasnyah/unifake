@@ -21,7 +21,11 @@ jobs:
       - run: cargo fmt --all -- --check
       - run: cargo clippy --workspace --all-targets -- -D warnings
       - run: cargo test --workspace
+      - run: cargo clippy --workspace --all-features --all-targets -- -D warnings
+      - run: cargo test --workspace --all-features
+      - run: cargo test -p unifake --no-default-features --features id-address-full
       - run: cargo xtask validate-data
+      - run: python3 scripts/check_country_coverage.py
       - name: Conformance vectors are current
         run: |
           cargo run -q -p unifake --example conformance > /tmp/vectors.json

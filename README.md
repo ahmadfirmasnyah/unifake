@@ -110,6 +110,7 @@ cargo fmt --all && cargo clippy --workspace --all-targets
 - [Adding a module](docs/ADDING_A_MODULE.md) — address/internet/... step by step
 - [Bindings](docs/BINDINGS.md) — per-language strategy
 - [Data & licensing](docs/DATA_LICENSING.md) — sources and rules
+- [Country dataset tracker](docs/COUNTRY_COVERAGE.md) — 195 UN-scope states and per-dataset coverage
 - [Roadmap](docs/ROADMAP.md) — phases to 1.0
 - [Research: feature inventory](docs/RESEARCH_FEATURE_INVENTORY.md) — what every faker library/website offers, and the unifake superset plan
 - [Contributing](CONTRIBUTING.md)

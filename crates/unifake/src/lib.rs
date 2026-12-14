@@ -75,6 +75,8 @@ mod data;
 mod gender;
 
 pub use address::{Address, AddressRecord};
+#[cfg(feature = "id-address-full")]
+pub use address::{IndonesianAddress, IndonesianArea, IndonesianVillageKind};
 pub use color::{Color, Hsl, Rgb};
 pub use datetime::{Date, DateTime, Time};
 pub use error::Error;

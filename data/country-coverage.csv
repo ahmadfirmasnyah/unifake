@@ -1,0 +1,196 @@
+iso_alpha2,iso_alpha3,m49,country,un_status,locale,person_names,person_provenance,administrative_hierarchy,postcode_reference,address_provenance,geonames_adm2_crosscheck
+AF,AFG,004,Afghanistan,member,,not_started,,not_started,not_started,,not_started
+AL,ALB,008,Albania,member,,not_started,,not_started,not_started,,not_started
+DZ,DZA,012,Algeria,member,,not_started,,not_started,not_started,,not_started
+AD,AND,020,Andorra,member,,not_started,,not_started,not_started,,not_started
+AO,AGO,024,Angola,member,,not_started,,not_started,not_started,,not_started
+AG,ATG,028,Antigua and Barbuda,member,,not_started,,not_started,not_started,,not_started
+AR,ARG,032,Argentina,member,,not_started,,not_started,not_started,,not_started
+AM,ARM,051,Armenia,member,,not_started,,not_started,not_started,,not_started
+AU,AUS,036,Australia,member,,not_started,,not_started,not_started,,not_started
+AT,AUT,040,Austria,member,,not_started,,not_started,not_started,,not_started
+AZ,AZE,031,Azerbaijan,member,,not_started,,not_started,not_started,,not_started
+BS,BHS,044,Bahamas (The),member,,not_started,,not_started,not_started,,not_started
+BH,BHR,048,Bahrain,member,,not_started,,not_started,not_started,,not_started
+BD,BGD,050,Bangladesh,member,,not_started,,not_started,not_started,,not_started
+BB,BRB,052,Barbados,member,,not_started,,not_started,not_started,,not_started
+BY,BLR,112,Belarus,member,,not_started,,not_started,not_started,,not_started
+BE,BEL,056,Belgium,member,,not_started,,not_started,not_started,,not_started
+BZ,BLZ,084,Belize,member,,not_started,,not_started,not_started,,not_started
+BJ,BEN,204,Benin,member,,not_started,,not_started,not_started,,not_started
+BT,BTN,064,Bhutan,member,,not_started,,not_started,not_started,,not_started
+BO,BOL,068,Bolivia (Plurinational State of),member,,not_started,,not_started,not_started,,not_started
+BA,BIH,070,Bosnia and Herzegovina,member,,not_started,,not_started,not_started,,not_started
+BW,BWA,072,Botswana,member,,not_started,,not_started,not_started,,not_started
+BR,BRA,076,Brazil,member,,not_started,,not_started,not_started,,not_started
+BN,BRN,096,Brunei Darussalam,member,,not_started,,not_started,not_started,,not_started
+BG,BGR,100,Bulgaria,member,,not_started,,not_started,not_started,,not_started
+BF,BFA,854,Burkina Faso,member,,not_started,,not_started,not_started,,not_started
+BI,BDI,108,Burundi,member,,not_started,,not_started,not_started,,not_started
+CV,CPV,132,Cabo Verde,member,,not_started,,not_started,not_started,,not_started
+KH,KHM,116,Cambodia,member,,not_started,,not_started,not_started,,not_started
+CM,CMR,120,Cameroon,member,,not_started,,not_started,not_started,,not_started
+CA,CAN,124,Canada,member,,not_started,,not_started,not_started,,not_started
+CF,CAF,140,Central African Republic,member,,not_started,,not_started,not_started,,not_started
+TD,TCD,148,Chad,member,,not_started,,not_started,not_started,,not_started
+CL,CHL,152,Chile,member,,not_started,,not_started,not_started,,not_started
+CN,CHN,156,China (the People's Republic of),member,,not_started,,not_started,not_started,,not_started
+CO,COL,170,Colombia,member,,not_started,,not_started,not_started,,not_started
+KM,COM,174,Comoros,member,,not_started,,not_started,not_started,,not_started
+CG,COG,178,Congo,member,,not_started,,not_started,not_started,,not_started
+CR,CRI,188,Costa Rica,member,,not_started,,not_started,not_started,,not_started
+HR,HRV,191,Croatia,member,,not_started,,not_started,not_started,,not_started
+CU,CUB,192,Cuba,member,,not_started,,not_started,not_started,,not_started
+CY,CYP,196,Cyprus,member,,not_started,,not_started,not_started,,not_started
+CZ,CZE,203,Czechia,member,,not_started,,not_started,not_started,,not_started
+CI,CIV,384,Côte D'Ivoire,member,,not_started,,not_started,not_started,,not_started
+KP,PRK,408,Democratic People's Republic of Korea,member,,not_started,,not_started,not_started,,not_started
+CD,COD,180,Democratic Republic of the Congo,member,,not_started,,not_started,not_started,,not_started
+DK,DNK,208,Denmark,member,,not_started,,not_started,not_started,,not_started
+DJ,DJI,262,Djibouti,member,,not_started,,not_started,not_started,,not_started
+DM,DMA,212,Dominica,member,,not_started,,not_started,not_started,,not_started
+DO,DOM,214,Dominican Republic,member,,not_started,,not_started,not_started,,not_started
+EC,ECU,218,Ecuador,member,,not_started,,not_started,not_started,,not_started
+EG,EGY,818,Egypt,member,,not_started,,not_started,not_started,,not_started
+SV,SLV,222,El Salvador,member,,not_started,,not_started,not_started,,not_started
+GQ,GNQ,226,Equatorial Guinea,member,,not_started,,not_started,not_started,,not_started
+ER,ERI,232,Eritrea,member,,not_started,,not_started,not_started,,not_started
+EE,EST,233,Estonia,member,,not_started,,not_started,not_started,,not_started
+SZ,SWZ,748,Eswatini,member,,not_started,,not_started,not_started,,not_started
+ET,ETH,231,Ethiopia,member,,not_started,,not_started,not_started,,not_started
+FJ,FJI,242,Fiji,member,,not_started,,not_started,not_started,,not_started
+FI,FIN,246,Finland,member,,not_started,,not_started,not_started,,not_started
+FR,FRA,250,France,member,,not_started,,not_started,not_started,,not_started
+GA,GAB,266,Gabon,member,,not_started,,not_started,not_started,,not_started
+GM,GMB,270,Gambia (Republic of The),member,,not_started,,not_started,not_started,,not_started
+GE,GEO,268,Georgia,member,,not_started,,not_started,not_started,,not_started
+DE,DEU,276,Germany,member,de_DE,available,locales/de_DE/PROVENANCE.md,not_started,not_started,,not_started
+GH,GHA,288,Ghana,member,,not_started,,not_started,not_started,,not_started
+GR,GRC,300,Greece,member,,not_started,,not_started,not_started,,not_started
+GD,GRD,308,Grenada,member,,not_started,,not_started,not_started,,not_started
+GT,GTM,320,Guatemala,member,,not_started,,not_started,not_started,,not_started
+GN,GIN,324,Guinea,member,,not_started,,not_started,not_started,,not_started
+GW,GNB,624,Guinea Bissau,member,,not_started,,not_started,not_started,,not_started
+GY,GUY,328,Guyana,member,,not_started,,not_started,not_started,,not_started
+HT,HTI,332,Haiti,member,,not_started,,not_started,not_started,,not_started
+VA,VAT,336,Holy See,observer,,not_started,,not_started,not_started,,not_started
+HN,HND,340,Honduras,member,,not_started,,not_started,not_started,,not_started
+HU,HUN,348,Hungary,member,,not_started,,not_started,not_started,,not_started
+IS,ISL,352,Iceland,member,,not_started,,not_started,not_started,,not_started
+IN,IND,356,India,member,,not_started,,not_started,not_started,,not_started
+ID,IDN,360,Indonesia,member,id_ID,available,locales/id_ID/PROVENANCE.md,available,reference_join,../crates/unifake/data/id_ID/full_address/PROVENANCE.md,available
+IR,IRN,364,Iran (Islamic Republic of),member,,not_started,,not_started,not_started,,not_started
+IQ,IRQ,368,Iraq,member,,not_started,,not_started,not_started,,not_started
+IE,IRL,372,Ireland,member,,not_started,,not_started,not_started,,not_started
+IL,ISR,376,Israel,member,,not_started,,not_started,not_started,,not_started
+IT,ITA,380,Italy,member,,not_started,,not_started,not_started,,not_started
+JM,JAM,388,Jamaica,member,,not_started,,not_started,not_started,,not_started
+JP,JPN,392,Japan,member,,not_started,,not_started,not_started,,not_started
+JO,JOR,400,Jordan,member,,not_started,,not_started,not_started,,not_started
+KZ,KAZ,398,Kazakhstan,member,,not_started,,not_started,not_started,,not_started
+KE,KEN,404,Kenya,member,,not_started,,not_started,not_started,,not_started
+KI,KIR,296,Kiribati,member,,not_started,,not_started,not_started,,not_started
+KW,KWT,414,Kuwait,member,,not_started,,not_started,not_started,,not_started
+KG,KGZ,417,Kyrgyzstan,member,,not_started,,not_started,not_started,,not_started
+LA,LAO,418,Lao People’s Democratic Republic,member,,not_started,,not_started,not_started,,not_started
+LV,LVA,428,Latvia,member,,not_started,,not_started,not_started,,not_started
+LB,LBN,422,Lebanon,member,,not_started,,not_started,not_started,,not_started
+LS,LSO,426,Lesotho,member,,not_started,,not_started,not_started,,not_started
+LR,LBR,430,Liberia,member,,not_started,,not_started,not_started,,not_started
+LY,LBY,434,Libya,member,,not_started,,not_started,not_started,,not_started
+LI,LIE,438,Liechtenstein,member,,not_started,,not_started,not_started,,not_started
+LT,LTU,440,Lithuania,member,,not_started,,not_started,not_started,,not_started
+LU,LUX,442,Luxembourg,member,,not_started,,not_started,not_started,,not_started
+MG,MDG,450,Madagascar,member,,not_started,,not_started,not_started,,not_started
+MW,MWI,454,Malawi,member,,not_started,,not_started,not_started,,not_started
+MY,MYS,458,Malaysia,member,,not_started,,not_started,not_started,,not_started
+MV,MDV,462,Maldives,member,,not_started,,not_started,not_started,,not_started
+ML,MLI,466,Mali,member,,not_started,,not_started,not_started,,not_started
+MT,MLT,470,Malta,member,,not_started,,not_started,not_started,,not_started
+MH,MHL,584,Marshall Islands,member,,not_started,,not_started,not_started,,not_started
+MR,MRT,478,Mauritania,member,,not_started,,not_started,not_started,,not_started
+MU,MUS,480,Mauritius,member,,not_started,,not_started,not_started,,not_started
+MX,MEX,484,Mexico,member,,not_started,,not_started,not_started,,not_started
+FM,FSM,583,Micronesia (Federated States of),member,,not_started,,not_started,not_started,,not_started
+MC,MCO,492,Monaco,member,,not_started,,not_started,not_started,,not_started
+MN,MNG,496,Mongolia,member,,not_started,,not_started,not_started,,not_started
+ME,MNE,499,Montenegro,member,,not_started,,not_started,not_started,,not_started
+MA,MAR,504,Morocco,member,,not_started,,not_started,not_started,,not_started
+MZ,MOZ,508,Mozambique,member,,not_started,,not_started,not_started,,not_started
+MM,MMR,104,Myanmar,member,,not_started,,not_started,not_started,,not_started
+NA,NAM,516,Namibia,member,,not_started,,not_started,not_started,,not_started
+NR,NRU,520,Naoero,member,,not_started,,not_started,not_started,,not_started
+NP,NPL,524,Nepal,member,,not_started,,not_started,not_started,,not_started
+NL,NLD,528,Netherlands (Kingdom of the),member,,not_started,,not_started,not_started,,not_started
+NZ,NZL,554,New Zealand,member,,not_started,,not_started,not_started,,not_started
+NI,NIC,558,Nicaragua,member,,not_started,,not_started,not_started,,not_started
+NE,NER,562,Niger,member,,not_started,,not_started,not_started,,not_started
+NG,NGA,566,Nigeria,member,,not_started,,not_started,not_started,,not_started
+MK,MKD,807,North Macedonia,member,,not_started,,not_started,not_started,,not_started
+NO,NOR,578,Norway,member,,not_started,,not_started,not_started,,not_started
+OM,OMN,512,Oman,member,,not_started,,not_started,not_started,,not_started
+PK,PAK,586,Pakistan,member,,not_started,,not_started,not_started,,not_started
+PW,PLW,585,Palau,member,,not_started,,not_started,not_started,,not_started
+PA,PAN,591,Panama,member,,not_started,,not_started,not_started,,not_started
+PG,PNG,598,Papua New Guinea,member,,not_started,,not_started,not_started,,not_started
+PY,PRY,600,Paraguay,member,,not_started,,not_started,not_started,,not_started
+PE,PER,604,Peru,member,,not_started,,not_started,not_started,,not_started
+PH,PHL,608,Philippines,member,,not_started,,not_started,not_started,,not_started
+PL,POL,616,Poland,member,,not_started,,not_started,not_started,,not_started
+PT,PRT,620,Portugal,member,,not_started,,not_started,not_started,,not_started
+QA,QAT,634,Qatar,member,,not_started,,not_started,not_started,,not_started
+KR,KOR,410,Republic of Korea,member,,not_started,,not_started,not_started,,not_started
+MD,MDA,498,Republic of Moldova,member,,not_started,,not_started,not_started,,not_started
+RO,ROU,642,Romania,member,,not_started,,not_started,not_started,,not_started
+RU,RUS,643,Russian Federation,member,,not_started,,not_started,not_started,,not_started
+RW,RWA,646,Rwanda,member,,not_started,,not_started,not_started,,not_started
+KN,KNA,659,Saint Kitts and Nevis,member,,not_started,,not_started,not_started,,not_started
+LC,LCA,662,Saint Lucia,member,,not_started,,not_started,not_started,,not_started
+VC,VCT,670,Saint Vincent and the Grenadines,member,,not_started,,not_started,not_started,,not_started
+WS,WSM,882,Samoa,member,,not_started,,not_started,not_started,,not_started
+SM,SMR,674,San Marino,member,,not_started,,not_started,not_started,,not_started
+ST,STP,678,Sao Tome and Principe,member,,not_started,,not_started,not_started,,not_started
+SA,SAU,682,Saudi Arabia,member,,not_started,,not_started,not_started,,not_started
+SN,SEN,686,Senegal,member,,not_started,,not_started,not_started,,not_started
+RS,SRB,688,Serbia,member,,not_started,,not_started,not_started,,not_started
+SC,SYC,690,Seychelles,member,,not_started,,not_started,not_started,,not_started
+SL,SLE,694,Sierra Leone,member,,not_started,,not_started,not_started,,not_started
+SG,SGP,702,Singapore,member,,not_started,,not_started,not_started,,not_started
+SK,SVK,703,Slovakia,member,,not_started,,not_started,not_started,,not_started
+SI,SVN,705,Slovenia,member,,not_started,,not_started,not_started,,not_started
+SB,SLB,090,Solomon Islands,member,,not_started,,not_started,not_started,,not_started
+SO,SOM,706,Somalia,member,,not_started,,not_started,not_started,,not_started
+ZA,ZAF,710,South Africa,member,,not_started,,not_started,not_started,,not_started
+SS,SSD,728,South Sudan,member,,not_started,,not_started,not_started,,not_started
+ES,ESP,724,Spain,member,es_ES,available,locales/es_ES/PROVENANCE.md,not_started,not_started,,not_started
+LK,LKA,144,Sri Lanka,member,,not_started,,not_started,not_started,,not_started
+PS,PSE,275,State of Palestine,observer,,not_started,,not_started,not_started,,not_started
+SD,SDN,729,Sudan,member,,not_started,,not_started,not_started,,not_started
+SR,SUR,740,Suriname,member,,not_started,,not_started,not_started,,not_started
+SE,SWE,752,Sweden,member,,not_started,,not_started,not_started,,not_started
+CH,CHE,756,Switzerland,member,,not_started,,not_started,not_started,,not_started
+SY,SYR,760,Syrian Arab Republic,member,,not_started,,not_started,not_started,,not_started
+TJ,TJK,762,Tajikistan,member,,not_started,,not_started,not_started,,not_started
+TH,THA,764,Thailand,member,,not_started,,not_started,not_started,,not_started
+TL,TLS,626,Timor-Leste,member,,not_started,,not_started,not_started,,not_started
+TG,TGO,768,Togo,member,,not_started,,not_started,not_started,,not_started
+TO,TON,776,Tonga,member,,not_started,,not_started,not_started,,not_started
+TT,TTO,780,Trinidad and Tobago,member,,not_started,,not_started,not_started,,not_started
+TN,TUN,788,Tunisia,member,,not_started,,not_started,not_started,,not_started
+TM,TKM,795,Turkmenistan,member,,not_started,,not_started,not_started,,not_started
+TV,TUV,798,Tuvalu,member,,not_started,,not_started,not_started,,not_started
+TR,TUR,792,Türkiye,member,,not_started,,not_started,not_started,,not_started
+UG,UGA,800,Uganda,member,,not_started,,not_started,not_started,,not_started
+UA,UKR,804,Ukraine,member,,not_started,,not_started,not_started,,not_started
+AE,ARE,784,United Arab Emirates,member,,not_started,,not_started,not_started,,not_started
+GB,GBR,826,United Kingdom of Great Britain and Northern Ireland,member,,not_started,,not_started,not_started,,not_started
+TZ,TZA,834,United Republic of Tanzania,member,,not_started,,not_started,not_started,,not_started
+US,USA,840,United States of America,member,en_US,available,locales/en_US/PROVENANCE.md,not_started,not_started,,not_started
+UY,URY,858,Uruguay,member,,not_started,,not_started,not_started,,not_started
+UZ,UZB,860,Uzbekistan,member,,not_started,,not_started,not_started,,not_started
+VU,VUT,548,Vanuatu,member,,not_started,,not_started,not_started,,not_started
+VE,VEN,862,"Venezuela, Bolivarian Republic of",member,,not_started,,not_started,not_started,,not_started
+VN,VNM,704,Viet Nam,member,,not_started,,not_started,not_started,,not_started
+YE,YEM,887,Yemen,member,,not_started,,not_started,not_started,,not_started
+ZM,ZMB,894,Zambia,member,,not_started,,not_started,not_started,,not_started
+ZW,ZWE,716,Zimbabwe,member,,not_started,,not_started,not_started,,not_started

@@ -32,3 +32,8 @@ traceable, or it does not ship.
 | es_ES | 18,000 across six disjoint pools | Constructed from Spanish naming elements | See provenance |
 
 See [US](../data/locales/en_US/PROVENANCE.md), [Indonesia](../data/locales/id_ID/PROVENANCE.md), [Germany](../data/locales/de_DE/PROVENANCE.md), and [Spain](../data/locales/es_ES/PROVENANCE.md) for exact methodology. Constructed entries are not census records.
+
+## Indonesia address datasets
+
+- [GeoNames regional cross-check](../data/locales/id_ID/address/PROVENANCE.md): 38 provinces and 514 kabupaten/kota, CC BY 4.0 with attribution; reference TSV, not compiled.
+- [Opt-in full-address snapshot](../crates/unifake/data/id_ID/full_address/PROVENANCE.md): administrative directory and separate postcode join, MIT upstream licenses carried beside the embedded data. Covers 38 provinces, 514 kabupaten/kota, 7,285 kecamatan, and 83,762 desa/kelurahan/desa adat in the pinned snapshot. A joined postcode is not proof of deliverability.

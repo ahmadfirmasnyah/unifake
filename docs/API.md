@@ -65,3 +65,26 @@ Emails use example.com/.org/.net, US phones use the reserved
 test prefixes (Luhn-valid), IBANs are test-format with valid
 MOD-97 check digits. Nothing generated identifies a real person,
 account, or wallet.
+
+## Indonesian full-address fixtures (Rust, opt-in)
+
+Enable Cargo feature `id-address-full`, set locale to `id_ID`, then use
+`faker.address().indonesian_area()` for the administrative path or
+`faker.address().indonesian_address()` for a formatted test address.
+
+```rust
+use unifake::{Faker, Locale};
+
+let mut faker = Faker::with_locale(42, Locale::from_code("id_ID")?);
+let address = faker.address().indonesian_address().expect("id_ID locale");
+println!("{}", address.full_address());
+println!("{}", address.area.administrative_code());
+# Ok::<(), unifake::Error>(())
+```
+
+The four tiers and postcode are tied to one sampled village from a
+versioned snapshot; the street/house number and RT/RW are fictional.
+This is not suitable for delivery. The methods return `None` for other
+locales without advancing the seed. Existing methods and default package
+features are unchanged; non-Rust bindings do not yet expose these methods.
+See [sources and limitations](../crates/unifake/data/id_ID/full_address/PROVENANCE.md).
