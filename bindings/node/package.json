@@ -1,0 +1,39 @@
+{
+  "description": "Deterministic fake-data generator with guaranteed-unique batches (Rust core). Works in Node.js and Bun.",
+  "devDependencies": {
+    "@napi-rs/cli": "^2.18.0"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "faker",
+    "fake-data",
+    "test-data",
+    "mock",
+    "bun"
+  ],
+  "license": "MIT OR Apache-2.0",
+  "main": "index.js",
+  "name": "unifake",
+  "napi": {
+    "name": "unifake",
+    "triples": {
+      "additional": [
+        "aarch64-apple-darwin",
+        "aarch64-unknown-linux-gnu",
+        "aarch64-unknown-linux-musl",
+        "x86_64-unknown-linux-musl"
+      ],
+      "defaults": true
+    }
+  },
+  "scripts": {
+    "build": "napi build --platform --release",
+    "build:debug": "napi build --platform",
+    "test": "node --test unifake.test.mjs",
+    "test:bun": "bun test unifake.test.mjs"
+  },
+  "types": "index.d.ts",
+  "version": "0.1.0"
+}

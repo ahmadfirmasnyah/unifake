@@ -1,0 +1,19 @@
+[package]
+name = "unifake-python"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.81"
+license = "MIT OR Apache-2.0"
+publish = false
+description = "Python binding for unifake (PyO3 + maturin)."
+
+[lib]
+name = "_unifake"
+crate-type = ["cdylib"]
+
+[dependencies]
+unifake = { path = "../../crates/unifake" }
+pyo3 = { version = "0.23", features = ["abi3-py39", "extension-module"] }
+
+# Detach from the root workspace: maturin builds this crate directly.
+[workspace]

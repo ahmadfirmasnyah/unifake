@@ -1,0 +1,25 @@
+unifake
+Copyright 2026 unifake contributors
+Licensed under MIT OR Apache-2.0 (see LICENSE-MIT / LICENSE-APACHE).
+
+Locale data attributions
+------------------------
+en_US person names: derived from US Social Security Administration
+baby-name data and US Census Bureau 2020 surname data (US federal
+government works, public domain). See
+data/locales/en_US/PROVENANCE.md for methodology.
+
+id_ID person names: 4,587 attested names derived from Wikidata
+(CC0) via the ibahasa/indonesian-proper-nouns dataset (CC0 1.0),
+expanded to 18,000 with constructed Indonesian pattern names.
+Attribution not required; credited as good practice. See
+data/locales/id_ID/PROVENANCE.md for methodology.
+
+de_DE / es_ES person names: constructed from authentic German /
+Spanish naming elements for faker use; no external dataset copied.
+See data/locales/de_DE/PROVENANCE.md and
+data/locales/es_ES/PROVENANCE.md.
+
+Add an entry here for every locale whose data license requires
+attribution (e.g. CC-BY sources), and ship this file in every
+published package.

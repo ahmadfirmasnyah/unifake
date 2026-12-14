@@ -1,0 +1,36 @@
+{
+  "version": "0.1.0",
+  "locale": "en_US",
+  "seed": 42,
+  "male_names_first_5": [
+    {"first_name": "Barrett", "middle_name": "Hermes", "last_name": "Palmieri"},
+    {"first_name": "Tylen", "middle_name": "Zayan", "last_name": "Rolon"},
+    {"first_name": "Ned", "middle_name": "Sohan", "last_name": "Risner"},
+    {"first_name": "Kevon", "middle_name": "Mynor", "last_name": "Fehr"},
+    {"first_name": "Ridge", "middle_name": "Finian", "last_name": "Pina"}
+  ],
+  "female_unique_names_first_5": [
+    {"first_name": "Antonette", "middle_name": "Regine", "last_name": "Outlaw"},
+    {"first_name": "Honesty", "middle_name": "Nikayla", "last_name": "Faria"},
+    {"first_name": "Maricela", "middle_name": "Shenna", "last_name": "Scanlon"},
+    {"first_name": "Taraji", "middle_name": "Ravyn", "last_name": "Furlong"},
+    {"first_name": "Zainab", "middle_name": "Lory", "last_name": "Persaud"}
+  ],
+  "module_samples_seed_42": {
+    "address": "839 Sunset Terrace, Greensboro, Wyoming 77875, United States",
+    "email": "solarfalcon@example.org",
+    "username": "sunnyotter4",
+    "phone": "+1-634-555-0137",
+    "company": "Lakeshore Birchwood Holdings",
+    "job_title": "Head of Communications",
+    "iban": "DE88000000008770495788",
+    "credit_card": "3530111558853162",
+    "product": "Sleek Marble Mouse",
+    "date": "2017-07-20",
+    "sentence": "Proident occaecat service dolore woman.",
+    "uuid": "2c0162ba-5498-4a8d-b007-507a09e5a9e8",
+    "color": "#867227",
+    "animal": "Leafcutter Ant",
+    "dish": "Beef Rendang"
+  }
+}

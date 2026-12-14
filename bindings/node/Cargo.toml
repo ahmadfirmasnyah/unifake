@@ -1,0 +1,22 @@
+[package]
+name = "unifake-node"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.81"
+license = "MIT OR Apache-2.0"
+publish = false
+description = "Node.js/Bun binding for unifake (napi-rs)."
+
+[lib]
+crate-type = ["cdylib"]
+
+[dependencies]
+unifake = { path = "../../crates/unifake" }
+napi = { version = "2", features = ["napi6"] }
+napi-derive = "2"
+
+[build-dependencies]
+napi-build = "2"
+
+# Detach from the root workspace: napi-rs builds this crate directly.
+[workspace]
