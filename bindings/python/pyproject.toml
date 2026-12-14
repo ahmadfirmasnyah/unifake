@@ -1,0 +1,22 @@
+[build-system]
+requires = ["maturin>=1.7,<2.0"]
+build-backend = "maturin"
+
+[project]
+name = "unifake"
+version = "0.1.0"
+description = "Deterministic fake-data generator with guaranteed-unique batches (Rust core)."
+readme = "README.md"
+license = { text = "MIT OR Apache-2.0" }
+requires-python = ">=3.9"
+keywords = ["faker", "fake-data", "test-data", "mock"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Programming Language :: Rust",
+    "Programming Language :: Python :: 3",
+]
+
+[tool.maturin]
+module-name = "unifake._unifake"
+python-source = "python"
+features = ["pyo3/extension-module"]

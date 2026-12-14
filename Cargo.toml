@@ -1,0 +1,32 @@
+[workspace]
+resolver = "2"
+members = [
+    "crates/unifake",
+    "crates/unifake-ffi",
+    "xtask",
+]
+# Binding crates are built by their own toolchains (maturin / napi-rs)
+# and are intentionally not workspace members. See docs/BINDINGS.md.
+exclude = [
+    "bindings/python",
+    "bindings/node",
+]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.81"
+license = "MIT OR Apache-2.0"
+repository = "https://github.com/ahmadfirmasnyah/unifake"
+
+[workspace.lints.rust]
+unsafe_code = "forbid"
+missing_docs = "warn"
+
+[workspace.lints.clippy]
+all = "warn"
+pedantic = "warn"
+
+[profile.release]
+lto = true
+codegen-units = 1

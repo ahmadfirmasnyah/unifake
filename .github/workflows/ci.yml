@@ -1,0 +1,82 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+env:
+  CARGO_TERM_COLOR: always
+
+jobs:
+  rust:
+    name: Rust core (fmt, clippy, test, data)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: dtolnay/rust-toolchain@stable
+        with:
+          components: rustfmt, clippy
+      - uses: Swatinem/rust-cache@v2
+      - run: cargo fmt --all -- --check
+      - run: cargo clippy --workspace --all-targets -- -D warnings
+      - run: cargo test --workspace
+      - run: cargo xtask validate-data
+      - name: Conformance vectors are current
+        run: |
+          cargo run -q -p unifake --example conformance > /tmp/vectors.json
+          diff conformance/vectors.json /tmp/vectors.json
+
+  python:
+    name: Python binding
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - uses: dtolnay/rust-toolchain@stable
+      # maturin develop refuses to install into the system Python:
+      # it needs an active virtualenv (or a .venv it can discover).
+      - working-directory: bindings/python
+        run: |
+          python -m venv .venv
+          . .venv/bin/activate
+          pip install maturin pytest
+          maturin develop
+          pytest
+
+  node-bun:
+    name: Node + Bun binding
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - uses: oven-sh/setup-bun@v2
+      - uses: dtolnay/rust-toolchain@stable
+      - working-directory: bindings/node
+        run: |
+          npm install
+          npm run build:debug
+          npm test
+          npm run test:bun
+
+  go:
+    name: Go binding (embedded WASM + wazero)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-go@v5
+        with:
+          go-version: "1.22"
+      - uses: dtolnay/rust-toolchain@stable
+        with:
+          targets: wasm32-wasip1
+      - name: Rebuild embedded wasm from core
+        run: bash bindings/go/build_wasm.sh
+      - working-directory: bindings/go
+        run: |
+          go vet ./...
+          go test ./...

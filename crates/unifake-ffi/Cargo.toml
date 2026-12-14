@@ -1,0 +1,20 @@
+[package]
+name = "unifake-ffi"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+repository.workspace = true
+publish = false
+description = "C ABI for unifake: the common denominator for future language bindings."
+
+[lib]
+crate-type = ["cdylib", "staticlib", "rlib"]
+
+[dependencies]
+unifake = { path = "../unifake" }
+
+# FFI is the one crate allowed unsafe code, kept tiny and audited.
+[lints.rust]
+unsafe_code = "allow"
+missing_docs = "warn"

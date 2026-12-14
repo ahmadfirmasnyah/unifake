@@ -1,0 +1,24 @@
+name: Release
+
+# Lockstep release: one tag publishes every registry at the same
+# version. Go additionally needs a bindings/go/vX.Y.Z tag.
+# This workflow is a skeleton until Phase 0 claims the names and
+# configures OIDC trusted publishing per registry.
+on:
+  workflow_dispatch:
+    inputs:
+      version:
+        description: "Version to release, e.g. 0.1.0"
+        required: true
+
+jobs:
+  verify:
+    name: Verify before publish
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: dtolnay/rust-toolchain@stable
+      - run: cargo test --workspace
+      - run: cargo xtask validate-data
+      - name: TODO publish steps (crates.io, PyPI, npm, Go tag)
+        run: echo "Configure trusted publishing, then enable publish jobs. See docs/BINDINGS.md."

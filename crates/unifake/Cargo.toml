@@ -1,0 +1,38 @@
+[package]
+name = "unifake"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+repository.workspace = true
+description = "Deterministic fake-data generator with guaranteed-unique batches. Rust core for unifake bindings in Python, Node/Bun, Go, and more."
+keywords = ["faker", "fake-data", "mock", "test-data", "names"]
+categories = ["development-tools::testing"]
+
+[features]
+default = ["locale-en-us", "locale-id-id", "locale-de-de", "locale-es-es"]
+# One feature per locale keeps binaries small: enable only what you ship.
+# Bindings enable every locale. See docs/ADDING_A_LOCALE.md.
+locale-en-us = []
+locale-id-id = []
+locale-de-de = []
+locale-es-es = []
+
+[lints]
+workspace = true
+
+[[example]]
+name = "basic"
+required-features = ["locale-en-us"]
+
+[[example]]
+name = "unique_batch"
+required-features = ["locale-en-us"]
+
+[[example]]
+name = "conformance"
+required-features = ["locale-en-us"]
+
+[[example]]
+name = "id_id"
+required-features = ["locale-id-id"]
