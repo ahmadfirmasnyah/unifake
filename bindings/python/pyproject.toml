@@ -7,7 +7,8 @@ name = "unifake"
 version = "0.1.0"
 description = "Deterministic fake-data generator with guaranteed-unique batches (Rust core)."
 readme = "README.md"
-license = { text = "MIT OR Apache-2.0" }
+license = "MIT OR Apache-2.0"
+license-files = ["LICENSE-MIT", "LICENSE-APACHE", "NOTICE", "licenses/data/*/PROVENANCE.md"]
 requires-python = ">=3.9"
 keywords = ["faker", "fake-data", "test-data", "mock"]
 classifiers = [

@@ -5,6 +5,7 @@ edition.workspace = true
 rust-version.workspace = true
 license.workspace = true
 repository.workspace = true
+readme = "README.md"
 description = "Deterministic fake-data generator with guaranteed-unique batches. Rust core for unifake bindings in Python, Node/Bun, Go, and more."
 keywords = ["faker", "fake-data", "mock", "test-data", "names"]
 categories = ["development-tools::testing"]

@@ -35,5 +35,15 @@
     "test:bun": "bun test unifake.test.mjs"
   },
   "types": "index.d.ts",
-  "version": "0.1.0"
+  "version": "0.1.0",
+  "files": [
+    "index.js",
+    "index.d.ts",
+    "README.md",
+    "LICENSE-MIT",
+    "LICENSE-APACHE",
+    "NOTICE",
+    "licenses/",
+    "unifake.*.node"
+  ]
 }

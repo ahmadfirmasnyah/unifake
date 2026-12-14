@@ -30,6 +30,7 @@ jobs:
         run: |
           cargo run -q -p unifake --example conformance > /tmp/vectors.json
           diff conformance/vectors.json /tmp/vectors.json
+          cmp conformance/vectors.json bindings/go/testdata/vectors.json
 
   python:
     name: Python binding
@@ -84,3 +85,35 @@ jobs:
         run: |
           go vet ./...
           go test ./...
+
+  jvm:
+    name: Java + Kotlin/JVM binding
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: dtolnay/rust-toolchain@stable
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "21"
+          cache: maven
+          cache-dependency-path: bindings/jvm/pom.xml
+      - run: cargo build --locked -p unifake-ffi
+      - run: mvn -B -ntp -f bindings/jvm/pom.xml -Dunifake.native.path="$PWD/target/debug/libunifake_ffi.so" clean verify
+
+  php:
+    name: PHP FFI binding
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: dtolnay/rust-toolchain@stable
+      - uses: shivammathur/setup-php@v2
+        with:
+          php-version: "8.2"
+          extensions: ffi
+          ini-values: ffi.enable=1
+          tools: composer:v2
+          coverage: none
+      - run: composer validate --strict --no-check-lock
+      - run: cargo build --locked --release -p unifake-ffi
+      - run: php -d ffi.enable=1 bindings/php/tests/smoke.php "$PWD/target/release/libunifake_ffi.so"

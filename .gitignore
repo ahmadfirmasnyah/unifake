@@ -12,3 +12,7 @@ __pycache__/
 .DS_Store
 .idea/
 .vscode/
+
+# Composer is a library consumer/build tool for the PHP binding.
+/vendor/
+/composer.lock
