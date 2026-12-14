@@ -15,6 +15,8 @@ default = ["locale-en-us", "locale-id-id", "locale-de-de", "locale-es-es"]
 # Bindings enable every locale. See docs/ADDING_A_LOCALE.md.
 locale-en-us = []
 locale-id-id = []
+# Full administrative hierarchy is opt-in to keep standard bindings lean.
+id-address-full = ["locale-id-id"]
 locale-de-de = []
 locale-es-es = []
 

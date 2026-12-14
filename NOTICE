@@ -23,3 +23,11 @@ data/locales/es_ES/PROVENANCE.md.
 Add an entry here for every locale whose data license requires
 attribution (e.g. CC-BY sources), and ship this file in every
 published package.
+
+Indonesia address data:
+- GeoNames contributors, https://www.geonames.org/, CC BY 4.0.
+  Filtered and normalized ADM1/ADM2 references are documented in
+  data/locales/id_ID/address/PROVENANCE.md. Reference TSV only.
+- Cahya DSN's wilayah and wilayah_kodepos snapshots, MIT, are bundled
+  only for the optional full-address data. Their unmodified license
+  notices and provenance are in crates/unifake/data/id_ID/full_address/.

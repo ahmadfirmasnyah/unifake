@@ -17,6 +17,11 @@ use crate::util::{digits, pick};
 use alloc::format;
 use alloc::string::String;
 
+#[cfg(feature = "id-address-full")]
+mod indonesia;
+#[cfg(feature = "id-address-full")]
+pub use indonesia::{IndonesianAddress, IndonesianArea, IndonesianVillageKind};
+
 /// One generated address, split into parts. All parts come from the
 /// same locale, so the record is internally coherent.
 #[derive(Debug, Clone, PartialEq)]
@@ -100,6 +105,39 @@ impl<'a> Address<'a> {
         } else {
             format!("{number} {street}")
         }
+    }
+
+    /// Sample a coherent Indonesian administrative path without generating a street.
+    ///
+    /// Available with `id-address-full`; returns `None` without consuming the
+    /// seed unless the faker uses `id_ID`. Sampling is uniform over villages.
+    #[cfg(feature = "id-address-full")]
+    pub fn indonesian_area(&mut self) -> Option<IndonesianArea> {
+        self.is_indonesian()
+            .then(|| indonesia::area(self.rng.next_index(indonesia::COUNT)))
+    }
+
+    /// Generate a complete Indonesian-style test address.
+    ///
+    /// Uses a correlated geographic and postal snapshot; the street/house
+    /// number and RT/RW are synthetic. Existing address methods are unchanged.
+    #[cfg(feature = "id-address-full")]
+    pub fn indonesian_address(&mut self) -> Option<IndonesianAddress> {
+        let area = self.indonesian_area()?;
+        let rt = self.fixture_number(25);
+        let rw = self.fixture_number(15);
+        let number = self.fixture_number(9_999);
+        Some(IndonesianAddress {
+            street_address: format!("Jl. Contoh No. {number}"),
+            rt,
+            rw,
+            area,
+        })
+    }
+
+    #[cfg(feature = "id-address-full")]
+    fn fixture_number(&mut self, max: u16) -> u16 {
+        u16::try_from(self.rng.next_below(u64::from(max)) + 1).expect("bounded fixture number")
     }
 
     /// Secondary address line: apartment/suite (`en_US`) or
